@@ -1,0 +1,6 @@
+{
+  "name": "Sathi AI",
+  "description": "A bilingual Bengali and English personal AI assistant with voice commands, instant answers, and a persistent to-do list.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
